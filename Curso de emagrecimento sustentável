@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emagrecimento Sustentável - Página de Vendas</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f6f6; }
+    header { background: #2ecc71; color: #fff; padding: 40px 20px; text-align: center; }
+    h1 { margin: 0; font-size: 2.5rem; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    .beneficios, .conteudo, .cta, .prova { background: #fff; padding: 30px; margin-bottom: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h2 { color: #2ecc71; }
+    ul li { margin: 10px 0; }
+    .cta-btn { background: #e67e22; color: #fff; padding: 15px 25px; border-radius: 8px; font-size: 1.3rem; text-decoration: none; display: inline-block; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Curso Emagrecimento Sustentável</h1>
+    <p>Transforme seu corpo e sua saúde de forma leve, simples e definitiva.</p>
+  </header>  <section class="beneficios">
+    <h2>Por que este curso funciona?</h2>
+    <p>O método é baseado em estratégias reais, testadas e aprovadas, que unem nutrição prática, exercícios simples e mentalidade correta para vencer o efeito sanfona.</p>
+    <ul>
+      <li>Perda de peso saudável e contínua</li>
+      <li>Combate à compulsão e ansiedade alimentar</li>
+      <li>Exercícios simples para fazer em casa</li>
+      <li>Plano de alimentação acessível e flexível</li>
+      <li>Transformação real de hábitos</li>
+    </ul>
+  </section>  <section class="conteudo">
+    <h2>O que você vai encontrar dentro do curso</h2>
+    <ul>
+      <li>Módulo 1 – A base do emagrecimento sustentável</li>
+      <li>Módulo 2 – Aceleração do metabolismo</li>
+      <li>Módulo 3 – Estratégias anti-ansiedade</li>
+      <li>Módulo 4 – Treinos rápidos e eficientes</li>
+      <li>Módulo 5 – Como manter o peso ideal para sempre</li>
+    </ul>
+  </section>  <section class="prova">
+    <h2>Resultados reais</h2>
+    <p>O método já ajudou diversas pessoas a recuperar autoestima, energia e saúde através de um processo leve e totalmente possível.</p>
+  </section>  <section class="cta" style="text-align:center;">
+    <h2>Pronta para começar sua transformação?</h2>
+    <p>Garanta agora seu acesso ao curso completo e dê o primeiro passo rumo ao seu novo corpo e sua nova vida.</p>
+    <a href="#" class="cta-btn">QUERO COMEÇAR AGORA</a>
+  </section></body>
+</html>
